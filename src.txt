@@ -1,12 +1,12 @@
 begin
 {
-    declare $age1 as number set to 17
+    declare $age1 as number set to 17998123476543
     declare $studentName2 as text set to "Sana"
     declare $isValid3 as truth set to true
  
     #this is comment 
 
-    declare $marks1 as number set to 87
+    declare $marks1 as number sett to 87
     declare $courseName2 as text set to "Compiler Construction"
     declare $passed4 as truth set to false
 
@@ -17,7 +17,7 @@ begin
     set $marks1 to $marks1 + 5
 
     show $studentName2
-    show $marks1
+    show $marks1   #
 
     show "Student passed" if $marks1 >= 50
     otherwise
@@ -30,10 +30,10 @@ begin
         $age1++
     }
 
-    task $calculate()
+    task $calculate1()
     {
         declare $total1 as number set to 100
-        show "hello world"
+        show "hello world
         return
     }
     $calculate()
